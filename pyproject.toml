@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdm-meter-data-generator"
+version = "1.0.0"
+description = "Synthetic AMI/MDM meter reading generator with VEE edge cases for Oracle C2M/CCS testing."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+mdm-gen = "mdm_generator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
